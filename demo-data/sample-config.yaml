@@ -1,0 +1,14 @@
+environment: demo
+repository: Seppmail-Azure-VM-Snapshot
+partner: SEPPmail
+maintainer: Synedat Group GmbH
+focus: Azure VM snapshot handling around secure mail workloads and rollback patterns
+controls:
+  - ISO/IEC 27001
+  - BAIT
+  - DORA
+  - TISAX
+  - NIS2
+notes:
+  - Example configuration only
+  - Adjust permissions and network ranges before production use

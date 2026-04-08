@@ -1,0 +1,5 @@
+metric,value,unit
+Snapshot duration,81,demo
+Rollback readiness,82,demo
+Retention coverage,83,demo
+Change window compliance,84,demo

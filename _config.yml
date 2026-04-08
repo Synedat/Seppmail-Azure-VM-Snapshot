@@ -1,0 +1,4 @@
+title: Seppmail-Azure-VM-Snapshot
+description: Azure VM snapshot automation patterns for backup-adjacent workflows, recovery drills and evidence capture.
+theme: minima
+markdown: kramdown

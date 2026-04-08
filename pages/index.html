@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seppmail-Azure-VM-Snapshot demo</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin:0; background:#f8fafc; color:#0f172a; }
+    header { background:linear-gradient(135deg,#0f172a,#1d4ed8); color:white; padding:48px 64px; }
+    main { max-width:1100px; margin:0 auto; padding:32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+    .card { background:white; border:1px solid #cbd5e1; border-radius:18px; padding:20px; box-shadow:0 8px 24px rgba(15,23,42,.06); }
+    code, pre { background:#e2e8f0; border-radius:10px; padding:2px 6px; }
+    pre { padding:16px; overflow:auto; }
+    .pill { display:inline-block; background:#dbeafe; color:#1d4ed8; padding:8px 12px; border-radius:999px; margin-right:8px; margin-bottom:8px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Seppmail-Azure-VM-Snapshot</h1>
+  <p>Snapshot and rollback guidance for controlled Azure operations around secure mail workloads.</p>
+  <p>Maintained by Synedat Group GmbH in the SEPPmail partner ecosystem.</p>
+</header>
+<main>
+  <section class="grid">
+    <div class="card"><h2>Focus</h2><p>Azure VM snapshot handling around secure mail workloads and rollback patterns</p></div>
+    <div class="card"><h2>Demo story</h2><p>Show pre-change snapshot creation, naming standards, evidence capture and rollback criteria.</p></div>
+    <div class="card"><h2>Public value</h2><p>Use this repository as a credible technical starter for architecture reviews, operations onboarding, controlled demos and reusable engineering conversations.</p></div>
+  </section>
+  <section>
+    <h2>Metrics to show</h2>
+    <span class="pill">Snapshot duration</span><span class="pill">Rollback readiness</span><span class="pill">Retention coverage</span><span class="pill">Change window compliance</span>
+  </section>
+  <section class="grid">
+    <div class="card"><h2>Sample report</h2><pre>{
+  "vm": "seppmail-edge-01",
+  "snapshot": "pre-patch-2026-04-08",
+  "rollbackReady": true,
+  "retentionDays": 14,
+  "evidenceId": "snap-demo-005"
+}</pre></div>
+    <div class="card"><h2>Useful next extensions</h2><ul><li>snapshot inventory export</li><li>rollback checklist</li><li>HTML recovery report</li><li>tagging policy example</li></ul></div>
+  </section>
+  <section class="card"><h2>Synedat</h2><p>Synedat Group GmbH works across software engineering, cloud, infrastructure, operations and security-related implementation topics. The public repository family is intentionally structured so teams can discover, evaluate and adapt working material quickly.</p><p><a href="https://www.synedat.com/">www.synedat.com</a></p></section>
+</main>
+</body>
+</html>
